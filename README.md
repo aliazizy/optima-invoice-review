@@ -8,8 +8,6 @@ A small document-processing application that turns an invoice or receipt into an
 
 **Python, FastAPI, Google Gemini, Streamlit, SQLite and a native Android client.** The project demonstrates the boundary between AI extraction and deterministic validation/persistence: the model proposes fields, the user checks them, and the API validates and stores the confirmed record.
 
-**Status:** working local/trusted-use application with an optional Azure demonstration hosting layout. The API intentionally has no authentication. It is not a finished accounting system, a compliance-certified document service or a secure public multi-user platform.
-
 ## Screenshots
 
 Actual local runs using synthetic data and mock extraction:
@@ -282,3 +280,7 @@ Live documents are sent to Google; cancellation cannot undo that transmission. N
 ## Licence
 
 Released under the [MIT License](LICENSE). Third-party dependencies, Google Gemini and cloud services have their own licences, usage terms and charges.
+
+## Project scope and limitations
+
+**Status:** working local/trusted-use application with an optional Azure demonstration hosting layout. The API intentionally has no authentication. It is not a finished accounting system, a compliance-certified document service or a secure public multi-user platform.
