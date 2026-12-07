@@ -1,0 +1,25 @@
+# Credentials and local data
+.env
+.env.*
+!.env.example
+data/
+*.db
+*.db-*
+*.sqlite*
+*.pem
+*.p12
+*.jks
+*.keystore
+# Python and generated files
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+output/
+tmp/
+# Android and machine configuration
+android/.gradle/
+android/local.properties
+android/**/build/
+.DS_Store

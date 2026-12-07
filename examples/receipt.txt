@@ -1,0 +1,8 @@
+SYNTHETIC INVOICE - NOT FOR PAYMENT
+Demo Coffee Shop | accounts@example.invalid
+Invoice SAMPLE-001 | Date 2026-01-15 | Currency GBP
+Coffee beans - sample item | Qty 2 | Unit price 5.00 | Amount 10.00
+Subtotal GBP 10.00
+Tax GBP 2.00
+TOTAL GBP 12.00
+No real customer, supplier, bank details or payment instructions.
